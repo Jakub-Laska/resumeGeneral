@@ -2,7 +2,7 @@
 
 A simple general CV displaying my resume with a downloadable PDF for easy access.
 
-#
+# https://jakub-laska.github.io/resumeGeneral/
 
 <!-- 
 _______/\\\\\\\_______/\\\_____________        
